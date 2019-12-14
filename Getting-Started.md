@@ -14,4 +14,7 @@ https://zapier.com/learn/apis/chapter-1-introduction-to-apis/
 https://learning.getpostman.com/docs/postman-pro/integrations/github/
 * Basic knowledge of GitHub (DIY)
 
+* Creating MOdule 
+
+https://www.w3schools.com/python/python_modules.asp
   
