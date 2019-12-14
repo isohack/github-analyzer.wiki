@@ -1,13 +1,13 @@
 # About GitHub analyser 
-##  The Moto of this module is to analyser the GitHub ids of the participants for different objective 
+The Moto of this module is to analyser the GitHub ids of the participants for different objective 
 ### 1. For Generation of reports
-* a.	Basic idea is giving the participants a digital report of 
-* b.	what they have done?
-* c.	how much they achieved 
-* d.	what programming languages they used 
-* e.	how many milestones they achieved? 
-* f.	etc. 
-This will be a complementary certificate to all the participants telling about how they were at our competitions and also will be able to show their skills of. It will also cover the basic question raised in many hackathons teams unable to know why they failed or were lagging behind 
+Basic idea is giving the participants a digital report of 
+* what they have done?
+* how much they achieved 
+* what programming languages they used 
+* how many milestones they achieved?
+ 
+This will be a complementary certificate to all the participants telling about how they were at our competition and also will be able to show it of on different social media platform. It will also cover the basic question raised in many participating teams where they are  unable to know why they failed or were lagging behind others. 
 
 ### 2. For fetching dashboard data 
 This module is extremely crucial as it will be in continues use while the hackathon
