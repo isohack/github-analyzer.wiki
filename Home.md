@@ -7,7 +7,7 @@ Basic idea is giving the participants a digital report of
 * what programming languages they used 
 * how many milestones they achieved?
  
-This will be a complementary certificate to all the participants telling about how they were at our competition and also will be able to show it of on different social media platform. It will also cover the basic question raised in many participating teams where they are  unable to know why they failed or were lagging behind others. 
+This will be a complementary certificate to all the participants telling about how they were at our competition and also will be able to show it of on different social media platform. It will also cover the basic question raised by many participating teams where they are  unable to know why they failed or were lagging behind others. 
 
 ### 2. For fetching dashboard data 
 This module is extremely crucial as it will be in continues use while the hackathon.
