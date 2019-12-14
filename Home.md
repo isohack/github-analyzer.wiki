@@ -18,5 +18,5 @@ It will be alerting the participants about the necessary information like
 * statistical analysis –(optional)
 
 
-etc. since we get distracted way to easily there must be something to pull back our concentration and the information displaying on the dashboard will get the participants concentration back to the problem as it will tell them how much they have done, how many tasks are left etc.
+Since we get distracted way to easily there must be something to pull back our concentration and the information displaying on the dashboard will get the participants concentration back to the problem as it will tell them how much they have done, how many tasks are left etc.
 
